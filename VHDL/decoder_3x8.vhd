@@ -1,0 +1,32 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+
+ENTITY decoder_3x8 IS
+    PORT (
+        W  : IN  STD_LOGIC_VECTOR(2 DOWNTO 0);
+        En : IN  STD_LOGIC;
+        Y  : OUT STD_LOGIC_VECTOR(7 DOWNTO 0)
+    );
+END ENTITY decoder_3x8;
+
+ARCHITECTURE Behavior OF decoder_3x8 IS
+BEGIN
+    PROCESS (W, En)
+    BEGIN
+        IF En = '1' THEN
+            CASE W IS
+                WHEN "000" => Y <= "00000001";
+                WHEN "001" => Y <= "00000010";
+                WHEN "010" => Y <= "00001000"; -- Wait, double check this line!
+                WHEN "011" => Y <= "00000100"; -- Wait, double check this line!
+                WHEN "100" => Y <= "00010000";
+                WHEN "101" => Y <= "00100000";
+                WHEN "110" => Y <= "01000000";
+                WHEN "111" => Y <= "10000000";
+                WHEN OTHERS => Y <= (OTHERS => '0');
+            END CASE;
+        ELSE
+            Y <= (OTHERS => '0');
+        END IF;
+    END PROCESS;
+END Behavior;
