@@ -2,8 +2,6 @@
 
 A modular general-purpose processor designed in **VHDL** and simulated in **Altera Quartus II** for Digital Systems (COE 328, Spring 2026) at Toronto Metropolitan University. The design integrates clocked storage, finite-state control logic, an arithmetic logic unit (ALU), and seven-segment display output.
 
-> **Full Technical Report:** [`Report/COE328-Lab6-Report.pdf`](Report/COE328-Lab6-Report.pdf) — includes complete truth tables, block diagrams, schematics, and waveform analysis.
-
 ---
 
 ## Key Highlights
