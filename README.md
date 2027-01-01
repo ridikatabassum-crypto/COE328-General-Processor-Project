@@ -1,4 +1,4 @@
-Simple General-Purpose Processor
+# Simple General-Purpose Processor
 
 An 8-bit processor datapath built from registers, a finite state machine, a 4:16 decoder and an ALU, with results shown on seven-segment displays.
 
